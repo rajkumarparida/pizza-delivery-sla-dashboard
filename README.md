@@ -4,7 +4,7 @@
 
 An end-to-end MIS and data analysis project built with Excel for the web and Power BI.
 
-![Overview](Screenshot 2026-12-26 185204.png)
+![Overview](Screenshot%202026-12-26%20185204.png)
 
 ## 📌 Summary
 
@@ -34,10 +34,10 @@ An end-to-end MIS and data analysis project built with Excel for the web and Pow
 ## 📊 Dashboard
 
 ### Root Cause
-![Root Cause](Screenshot 2026-12-26 185218.png)
+![Root Cause](Screenshot%202026-12-26%20185218.png)
 
 ### Restaurant Scorecard
-![Restaurant Scorecard](Screenshot 2026-12-26 185228.png)
+![Restaurant Scorecard](Screenshot%202026-12-26%20185228.png)
 
 ## 🔍 Key findings
 
@@ -65,4 +65,4 @@ An end-to-end MIS and data analysis project built with Excel for the web and Pow
 |---|---|
 | `Pizza_Analysis.xlsx` | Data, MIS report, PivotTables, EDA and insights |
 | `Pizza_Dashboard.pbix` | Power BI dashboard (open in Power BI Desktop) |
-| `overview.png`, `root_cause.png`, `scorecard.png` | Dashboard screenshots |
+| `Screenshot 2026-12-26 *.png` | Dashboard screenshots |
