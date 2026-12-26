@@ -4,7 +4,7 @@
 
 An end-to-end MIS and data analysis project built with Excel for the web and Power BI.
 
-![Overview](overview.png)
+![Overview](Screenshot 2026-12-26 185204.png)
 
 ## 📌 Summary
 
@@ -34,10 +34,10 @@ An end-to-end MIS and data analysis project built with Excel for the web and Pow
 ## 📊 Dashboard
 
 ### Root Cause
-![Root Cause](root_cause.png)
+![Root Cause](Screenshot 2026-12-26 185218.png)
 
 ### Restaurant Scorecard
-![Restaurant Scorecard](scorecard.png)
+![Restaurant Scorecard](Screenshot 2026-12-26 185228.png)
 
 ## 🔍 Key findings
 
